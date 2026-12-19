@@ -84,6 +84,7 @@ All-in-one apps for downloading models and chatting offline.
 - [textgen (formerly text-generation-webui)](https://github.com/oobabooga/textgen) ![GitHub stars](https://img.shields.io/github/stars/oobabooga/textgen?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F05%2F20-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/oobabooga/textgen?style=flat) - Open-source desktop app for local LLMs with OpenAI / Anthropic-compatible API.
 - [AnythingLLM](https://anythingllm.com/) ![GitHub stars](https://img.shields.io/github/stars/Mintplex-Labs/anything-llm?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F17-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/Mintplex-Labs/anything-llm?style=flat) - Local-first desktop / self-hosted app with RAG and agents. ([GitHub](https://github.com/Mintplex-Labs/anything-llm))
 
+- [Ergo](https://github.com/tudor-22/Ergo) ![GitHub stars](https://img.shields.io/github/stars/tudor-22/Ergo?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/tudor-22/Ergo?style=flat) - Local-first desktop AI workspace for chat, coding, deep research and browser automation; run local LLMs (Ollama, LM Studio, llama.cpp, vLLM) or cloud providers, with computer use, persistent memory and MCP support (macOS; Apache-2.0). ([GitHub](https://github.com/tudor-22/Ergo))
 ---
 
 ## Chat UIs & front-ends
