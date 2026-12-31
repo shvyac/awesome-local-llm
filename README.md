@@ -130,6 +130,7 @@ Connect to Ollama, llama.cpp, or any OpenAI-compatible endpoint.
 - [llama-swap](https://github.com/mostlygeek/llama-swap) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/mostlygeek/llama-swap.svg) - OpenAI-compatible proxy that hot-swaps models on demand in front of llama.cpp or any local inference server.
 - [Hugging Face Hub](https://huggingface.co/models) - Main source of open model weights (search for GGUF, MLX, or AWQ / GPTQ variants).
 - [LocalForge](https://localai.hexmobius.com/en) - Decision reference for picking a local model or machine: separates memory fit, practical context, third-party measured speed (with quantization, runtime and concurrency) and unknowns, then shows a deployment command. Owns no test hardware and publishes no speed numbers of its own.
+- [RunOnMine](https://runonmine.com/) - Free browser planner for comparing local model memory requirements by GPU or Mac configuration and task (closed source).
 
 ---
 
